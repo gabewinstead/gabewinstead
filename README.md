@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Gabriel Winstead, CS freshman. Software, desktop tools, and web. A code editor loops through learn and ship calls for systems programming, software architecture, and real projects.">
+<img src="assets/header.svg" width="100%" alt="Gabriel Winstead, CS Freshman. Software, desktop tools, and web. A code editor loops through learn and ship calls for systems programming, software architecture, and real projects.">
 
 <a href="https://gabrielwinstead.com/portfolio"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
 <a href="https://github.com/gabewinstead"><img src="assets/btn-github.svg" height="40" alt="GitHub"></a>
@@ -8,9 +8,9 @@
 
 I'm a first-year Computer Science student focused on **shipping functional work**, **improving architecture**, and **refining implementation quality** across web apps, desktop utilities, and software projects.
 
-<img src="assets/about.svg" width="100%" alt="About. Computer Science freshman. Currently learning systems programming, Python, Kotlin, and software architecture. Open to software engineering and IT internships and collaborative projects.">
+<img src="assets/about.svg" width="100%" alt="About. Computer Science Freshman. Currently learning systems programming, Python, Kotlin, and software architecture. Open to software engineering and IT internships and collaborative projects.">
 
-<img src="assets/stack.svg" width="100%" alt="Stack. Languages: Python, TypeScript, JavaScript, Kotlin, Rust. Web and desktop: HTML and CSS, Vite, Tauri. Tools: Git, GitHub, VS Code, IntelliJ IDEA.">
+<img src="assets/stack.svg" width="100%" alt="Stack. Languages: Python, TypeScript, Kotlin. Web and desktop: HTML/CSS, Vite. Tools: Git, GitHub, VS Code, IntelliJ IDEA.">
 
 <img src="assets/projects-label.svg" width="100%" alt="Active projects">
 
