@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Gabriel Winstead, CS freshman. Software, desktop tools, and web. A debugger steps through an x86-64 listing that calls learn_fundamentals, build_projects, and ship_it.">
+<img src="assets/header-v2.svg" width="100%" alt="Gabriel Winstead, CS freshman. Software, desktop tools, and web. A debugger steps through an x86-64 listing that calls learn_fundamentals, build_projects, and ship_it.">
 
 <a href="https://gabrielwinstead.com/portfolio"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
 <a href="https://github.com/gabewinstead"><img src="assets/btn-github.svg" height="40" alt="GitHub"></a>
@@ -10,14 +10,14 @@ I'm a first-year Computer Science student focused on **shipping functional work*
 
 <img src="assets/about.svg" width="100%" alt="About. Computer Science freshman. Currently learning systems programming, Python, Kotlin, and software architecture. Open to software engineering and IT internships and collaborative projects.">
 
-<img src="assets/stack.svg" width="100%" alt="Stack. Languages: Python, TypeScript, Kotlin, HTML, CSS. Frameworks: Vite, Tauri. Tools: Git, GitHub, VS Code, IntelliJ IDEA.">
+<img src="assets/stack-v2.svg" width="100%" alt="Stack. Languages: Python, TypeScript, Kotlin, HTML, CSS. Frameworks: Vite, Tauri. Tools: Git, GitHub, VS Code, IntelliJ IDEA.">
 
 <img src="assets/projects-label.svg" width="100%" alt="Active projects">
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/gabewinstead/SpxtifyMediaVisuals"><img src="assets/project-spotify-lyrics-overlay.svg" width="100%" alt="Spotify Lyrics Overlay. Cross-platform desktop app with a real-time lyrics overlay and media visualizers. TypeScript, Tauri."></a><br/>
+<a href="https://github.com/gabewinstead/SpxtifyMediaVisuals"><img src="assets/project-spotify-v2.svg" width="100%" alt="Spotify Lyrics Overlay. Cross-platform desktop app with a real-time lyrics overlay and media visualizers. TypeScript, Tauri."></a><br/>
 <a href="https://gabewinstead.github.io/SpxtifyMediaVisuals/">Website ↗</a> · <a href="https://github.com/gabewinstead/SpxtifyMediaVisuals">Repository ↗</a>
 </td>
 <td width="50%" align="center" valign="top">
