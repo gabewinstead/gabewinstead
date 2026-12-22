@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="206" viewBox="0 0 490 206" font-family="ui-monospace,&#39;SF Mono&#39;,&#39;Cascadia Code&#39;,&#39;JetBrains Mono&#39;,Menlo,Consolas,&#39;DejaVu Sans Mono&#39;,&#39;Liberation Mono&#39;,monospace">
+<style>
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+  <clipPath id="win"><rect x="1" y="1" width="488" height="204" rx="14" /></clipPath>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" fill-opacity=".05" /></pattern>
+</defs>
+<g clip-path="url(#win)">
+  <rect width="490" height="206" fill="#0f141b" />
+  <rect width="490" height="206" fill="url(#dots)" />
+  <rect width="490" height="41" fill="#151c25" />
+  <line x1="0" y1="41.5" x2="490" y2="41.5" stroke="#263040" />
+</g>
+<rect x="1" y="1" width="488" height="204" rx="14" fill="none" stroke="#263040" stroke-width="1.5" />
+<circle cx="24" cy="20.5" r="6" fill="#ff5f57" /><circle cx="44" cy="20.5" r="6" fill="#febc2e" /><circle cx="64" cy="20.5" r="6" fill="#28c840" />
+<text x="245.0" y="25" text-anchor="middle" font-size="13" fill="#8b98a7">nva-studio</text>
+<text x="468" y="25" text-anchor="end" font-size="12" fill="#56657a">tooling</text>
+<text x="26" y="88" font-size="21" font-weight="700"><tspan fill="#58a6ff">› </tspan><tspan fill="#e6edf3">NVA Studio</tspan></text>
+<text x="26" y="122" font-size="13.5" fill="#8b98a7">Cfx.re / FiveM script store: shared UI library</text>
+<text x="26" y="144" font-size="13.5" fill="#8b98a7">(nva_lib), moderation tools, and server utilities.</text>
+<rect x="26" y="164" width="54" height="24" rx="6" fill="#58a6ff" fill-opacity=".1" stroke="#58a6ff" stroke-opacity=".4" />
+<text x="53.0" y="180" text-anchor="middle" font-size="12" fill="#58a6ff">Lua</text>
+<rect x="88" y="164" width="46" height="24" rx="6" fill="#d2a8ff" fill-opacity=".1" stroke="#d2a8ff" stroke-opacity=".4" />
+<text x="111.0" y="180" text-anchor="middle" font-size="12" fill="#d2a8ff">JS</text>
+<circle class="pulse" cx="464" cy="176" r="4" fill="#7ee2b8" />
+<text x="452" y="180" text-anchor="end" font-size="12" fill="#56657a">active</text>
+</svg>
