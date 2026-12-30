@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Gabriel Winstead, software developer and Computer Science freshman">
+<img src="assets/hero.svg" width="100%" alt="Gabe Winstead, software developer and Computer Science freshman">
 
 ### Featured projects
 
