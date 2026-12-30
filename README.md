@@ -1,39 +1,18 @@
 <div align="center">
 
-<img src="assets/header-v2.svg" width="100%" alt="Gabriel Winstead, CS freshman. Software, desktop tools, and web. A debugger steps through an x86-64 listing that calls learn_fundamentals, build_projects, and ship_it.">
+<img src="assets/hero.svg" width="100%" alt="Gabriel Winstead, software developer and Computer Science freshman">
 
-<a href="https://gabrielwinstead.com/portfolio"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>
-<a href="https://gabrielwinstead.com/contact"><img src="assets/btn-contact.svg" height="40" alt="Get in touch"></a>
+### Featured projects
 
-I'm a first-year Computer Science student and **creator of NVA Studio**, focused on **shipping functional work**, **improving architecture**, and **refining implementation quality** across web apps, desktop utilities, and game server tooling.
+<a href="https://github.com/gabewinstead/SpxtifyMediaVisuals"><img src="assets/card-spotify.svg" width="49%" alt="NowPlaying Visuals: synced lyrics for whatever is playing. Rust, TypeScript, Tauri."></a>
+<a href="https://nva-studio.store/"><img src="assets/card-nva.svg" width="49%" alt="NVA Studio: scripts and tools for FiveM servers. Lua, JavaScript."></a>
+<a href="https://gabrielwinstead.com/portfolio"><img src="assets/card-site.svg" width="49%" alt="Portfolio and photography business. TypeScript, Vite."></a>
+<a href="https://github.com/gabewinstead/To-Do-List"><img src="assets/card-todo.svg" width="49%" alt="To-Do List: a simple task tracker. Kotlin."></a>
 
-<img src="assets/about.svg" width="100%" alt="About. Computer Science freshman. Creator & Dev @ NVA Studio. Currently learning systems programming, Python, Kotlin, and software architecture. Open to software engineering and IT internships and collaborative projects.">
+<img src="assets/stack-v4.svg" width="100%" alt="Stack. Languages: Python, TypeScript, Rust, Kotlin, Lua. Frameworks: Tauri, Vite. Tools: Git, GitHub, VS Code, IntelliJ IDEA.">
 
-<img src="assets/stack-v3.svg" width="100%" alt="Stack. Languages: Python, TypeScript, Kotlin, Lua. Frameworks: Vite, Tauri. Tools: Git, GitHub, VS Code, IntelliJ IDEA.">
+Open to internships and freelance work
 
-<img src="assets/projects-label.svg" width="100%" alt="Active projects">
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<a href="https://nva-studio.store/"><img src="assets/project-nva-studio.svg" width="100%" alt="NVA Studio. Shared Lua/NUI UI library (nva_lib), server-validated admin/utility menus, and Discord bot tooling for FiveM. Lua, JavaScript, HTML/CSS."></a><br/>
-<a href="https://nva-studio.store/">Storefront ↗</a> · <a href="https://nva-studio.store/docs">Docs ↗</a>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/gabewinstead/SpxtifyMediaVisuals"><img src="assets/project-spotify-v3.svg" width="100%" alt="Spotify Lyrics Overlay. Cross-platform desktop app with a real-time lyrics overlay and media visualizers. Rust, TypeScript, Tauri."></a><br/>
-<a href="https://gabewinstead.github.io/SpxtifyMediaVisuals/">Website ↗</a> · <a href="https://github.com/gabewinstead/SpxtifyMediaVisuals">Repository ↗</a>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<a href="https://gabrielwinstead.com/portfolio"><img src="assets/project-portfolio-site.svg" width="100%" alt="Portfolio and Business Site. Dark-mode portfolio and services platform with a responsive layout. TypeScript, Vite."></a><br/>
-<a href="https://gabrielwinstead.com/portfolio">Portfolio ↗</a> · <a href="https://gabrielwinstead.com">Photography Business ↗</a>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/gabewinstead/To-Do-List"><img src="assets/project-task-manager.svg" width="100%" alt="Task and To-Do App. Lightweight task tracker focused on clean interface design and workflow organization. Kotlin."></a><br/>
-<a href="https://github.com/gabewinstead/To-Do-List">Repository ↗</a>
-</td>
-</tr>
-</table>
+**[Contact me](https://gabrielwinstead.com/contact)** · [Portfolio](https://gabrielwinstead.com/portfolio)
 
 </div>
