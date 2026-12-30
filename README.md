@@ -27,7 +27,9 @@
 </tr>
 </table>
 
-<img src="assets/stack-v4.svg" width="100%" alt="Stack. Languages: Python, TypeScript, Rust, Kotlin, Lua. Frameworks: Tauri, Vite. Tools: Git, GitHub, VS Code, IntelliJ IDEA.">
+<img src="https://skillicons.dev/icons?i=py,ts&theme=dark" height="48" alt="Python, TypeScript"> <img src="assets/ferris.png" height="48" alt="Rust"> <img src="https://skillicons.dev/icons?i=kotlin,lua&theme=dark" height="48" alt="Kotlin, Lua">
+
+Tauri · Vite · Git · GitHub · VS Code · IntelliJ IDEA
 
 Open to internships and freelance work
 
