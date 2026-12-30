@@ -4,10 +4,28 @@
 
 ### Featured projects
 
-<a href="https://github.com/gabewinstead/SpxtifyMediaVisuals"><img src="assets/card-spotify.svg" width="49%" alt="NowPlaying Visuals: synced lyrics for whatever is playing. Rust, TypeScript, Tauri."></a>
-<a href="https://nva-studio.store/"><img src="assets/card-nva.svg" width="49%" alt="NVA Studio: scripts and tools for FiveM servers. Lua, JavaScript."></a>
-<a href="https://gabrielwinstead.com/portfolio"><img src="assets/card-site.svg" width="49%" alt="Portfolio and photography business. TypeScript, Vite."></a>
-<a href="https://github.com/gabewinstead/To-Do-List"><img src="assets/card-todo.svg" width="49%" alt="To-Do List: a simple task tracker. Kotlin."></a>
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://github.com/gabewinstead/SpxtifyMediaVisuals"><img src="assets/card-spotify.svg" width="100%" alt="NowPlaying Visuals: synced lyrics for whatever is playing. Rust, TypeScript, Tauri."></a><br>
+<a href="https://gabewinstead.github.io/SpxtifyMediaVisuals/">Website</a> · <a href="https://github.com/gabewinstead/SpxtifyMediaVisuals">Repository</a>
+</td>
+<td width="50%" align="center">
+<a href="https://nva-studio.store/"><img src="assets/card-nva.svg" width="100%" alt="NVA Studio: scripts and tools for FiveM servers. Lua, JavaScript."></a><br>
+<a href="https://nva-studio.store/">Storefront</a> · <a href="https://nva-studio.store/docs">Docs</a> · <a href="https://github.com/NVA-Studio">Repositories</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://gabrielwinstead.com/portfolio"><img src="assets/card-site.svg" width="100%" alt="Portfolio and photography business. TypeScript, Vite."></a><br>
+<a href="https://gabrielwinstead.com/portfolio">Portfolio</a> · <a href="https://gabrielwinstead.com">Photography</a>
+</td>
+<td width="50%" align="center">
+<a href="https://github.com/gabewinstead/To-Do-List"><img src="assets/card-todo.svg" width="100%" alt="To-Do List: a simple task tracker. Kotlin."></a><br>
+<a href="https://github.com/gabewinstead/To-Do-List">Repository</a>
+</td>
+</tr>
+</table>
 
 <img src="assets/stack-v4.svg" width="100%" alt="Stack. Languages: Python, TypeScript, Rust, Kotlin, Lua. Frameworks: Tauri, Vite. Tools: Git, GitHub, VS Code, IntelliJ IDEA.">
 
